@@ -31,7 +31,7 @@ The objective is to design a structured database capable of handling real-world 
 
 ## Project Files
 - schema.sql
-- insertdata.sql
+- insert_data.sql
 - queries.sql
 - report.pdf
 - screenshots/
@@ -49,7 +49,8 @@ Includes:
 - Sales by category
 
 ## Video Demonstration
-(Add your video link here after uploading)
+https://youtu.be/6Hha0JqFWj4<img width="468" height="14" alt="image" src="https://github.com/user-attachments/assets/c618c025-e6a6-4c86-ae2c-8554ec05a97d" />
+
 
 ## Future Improvements
 Future improvements include adding reviews, ratings, and NoSQL integration.
